@@ -204,7 +204,7 @@ I'm interested in how software works beneath the surface — from efficient algo
     <tr>
       <td align="center"><b>🟤 AtCoder</b></td>
       <td align="center">Brown</td>
-      <td align="center"><b>712</b></td>
+      <td align="center"><b>783</b></td>
       <td align="center"><a href="https://atcoder.jp/users/tu1235">View profile ↗</a></td>
     </tr>
     <tr>
