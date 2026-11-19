@@ -19,7 +19,6 @@
 <a href="mailto:tanayumre@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://codolio.com/profile/NOOBCODE"><img src="https://img.shields.io/badge/Codolio-7545D6?style=for-the-badge" alt="Codolio"/></a>
 
-<!-- <br/> -->
 
 <img src="https://img.shields.io/badge/EDUCATION-IIIT%20NAGPUR-2563EB?style=flat-square" alt="IIIT Nagpur"/>
 <img src="https://img.shields.io/badge/FOCUS-C%2B%2B%20%7C%20FULL--STACK%20%7C%20AI-0891B2?style=flat-square" alt="Areas of focus"/>
