@@ -197,7 +197,7 @@ I'm interested in how software works beneath the surface — from efficient algo
     <tr>
       <td align="center"><b>🔵 Codeforces</b></td>
       <td align="center">Pupil</td>
-      <td align="center"><b>1293</b></td>
+      <td align="center"><b>1317</b></td>
       <td align="center"><a href="https://codeforces.com/profile/TANAY1235">View profile ↗</a></td>
     </tr>
     <tr>
