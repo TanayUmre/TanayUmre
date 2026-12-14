@@ -310,41 +310,69 @@ I'm interested in how software works beneath the surface — from efficient algo
 
 <!-- ======================= GITHUB STATS ======================= -->
 
-<div align="center">
 
 ## ✦ GITHUB STATS
 
-*An overview of my GitHub activity, language preferences, and contribution streak.*
+<p align="center">
+  <i>An overview of my GitHub activity, language preferences, and contribution streak.</i>
+</p>
 
 <br/>
 
-<img
-  src="https://github-readme-stats.shion.dev/api?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true"
-  alt="GitHub stats for TanayUmre"
-  height="170"
-/>
-<br/>
-<img
-  src="https://github-readme-stats.shion.dev/api/top-langs/?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
-  alt="Most-used languages by commits"
-  height="170"
-/>
-<br/>
-<img
-  src="https://streak-stats.demolab.com/?user=TanayUmre&theme=radical&hide_border=false"
-  alt="GitHub contribution streak for TanayUmre"
-  height="170"
-/>
+<!-- ROW 1: GitHub Stats & Contribution Streak -->
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.shion.dev/api?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true"
+    alt="GitHub Stats"
+    height="230"
+  />
+  &nbsp;
+  <img
+    src="https://streak-stats.demolab.com/?user=TanayUmre&theme=radical&hide_border=false"
+    alt="GitHub Contribution Streak"
+    height="230"
+  />
+</p>
+
+<!-- ROW 2: Most Used Languages & GitHub Roast -->
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.shion.dev/api/top-langs/?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
+    alt="Most Used Languages"
+    width="430"
+    height="230"
+  />
+  &nbsp;
+  <a href="https://ghfind.com/u/tanayumre?ref=badge">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://ghfind.com/api/card/mini/tanayumre?theme=dark"
+      />
+      <img
+        src="https://ghfind.com/api/card/mini/tanayumre?theme=light"
+        alt="GitHub Roast Score"
+        width="480"
+        height="230"
+      />
+    </picture>
+  </a>
+</p>
+
+<!-- ROW 3: Contribution Activity Graph -->
+
+<p align="center">
+  <img
+    src="https://github.pumbas.net/api/contributions/TanayUmre?colour=FE428E&bgColour=141321&dotColour=A9FEF7&days=30"
+    alt="GitHub Contribution Activity — Last 30 Days"
+    width="800"
+  />
+</p>
 
 <br/>
 
-<img
-  src="https://github.pumbas.net/api/contributions/TanayUmre?colour=70A5FD&bgColour=1A1B27&dotColour=38BDAE&days=30"
-  width="100%"
-  alt="Tanay's GitHub contribution activity graph for the last 30 days"
-/>
-
-<br/>
 
 <!-- <a href="https://visitcount.itsvg.in">
   <img src="https://komarev.com/ghpvc/?username=TanayUmre&icon=0&color=0891B2&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
