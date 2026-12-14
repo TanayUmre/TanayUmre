@@ -70,101 +70,40 @@ I'm interested in how software works beneath the surface — from efficient algo
 
 <h2 align="center">✦ SELECTED WORK</h2>
 
-<p align="center"><em>I like building things that solve a clear problem. Here are a few projects I've worked on.</em></p>
-
-<h3 align="center">🚀 01 — URLShortner</h3>
-<p align="center"><strong>A full-stack URL management platform</strong></p>
-
-<!-- PROJECT PREVIEW: Upload assets/urlshortner-preview.png and uncomment the image below. -->
-<!-- <p align="center"><img src="./assets/urlshortner-preview.png" width="92%" alt="URLShortner dashboard showing URL management and analytics" /></p> -->
-
-<p align="center">A URL shortener built with <strong>React and FastAPI</strong>, bringing link creation, management, and tracking together in one application.</p>
-
-**What it does**
-
-- 🔐 User authentication and personalized URL management.
-- 🔗 Custom aliases for shortened URLs.
-- 📊 Click tracking and analytics.
-- ⏳ Configurable URL expiration.
-- 🗄️ PostgreSQL integration.
-
-<p align="center"><strong>BUILT WITH</strong></p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <em>From backend services to interactive web applications.</em>
 </p>
 
-<p align="center"><strong>Independent project</strong></p>
-<p align="center">
-  <a href="https://github.com/TanayUmre/URLShortner"><img src="https://img.shields.io/badge/SOURCE%20CODE-181B23?style=for-the-badge&logo=github&logoColor=white" alt="View URLShortner source code"/></a>
-  <a href="https://urlshortener-frontend-1uyh.onrender.com"><img src="https://img.shields.io/badge/LIVE%20DEMO-0891B2?style=for-the-badge&logo=render&logoColor=white" alt="Open URLShortner live demo"/></a>
-</p>
+### Featured Projects
 
----
+| 🚀 URLShortner | 🎯 JobCurrent |
+| :--- | :--- |
+| **Full-stack URL management platform** | **AI-powered career discovery platform** |
+| Shorten, manage and track URLs through a personalized dashboard. | Discover relevant career opportunities through structured academic eligibility matching. |
+| 🔐 Authentication and custom aliases <br> 📊 Click tracking and analytics <br> ⏳ Configurable URL expiration | 🎓 Academic eligibility matching <br> 🏷️ CGPA, batch and branch filters <br> 🔄 Automated opportunity ingestion |
+| ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![AI](https://img.shields.io/badge/AI-7C3AED?style=flat-square) ![Data Processing](https://img.shields.io/badge/Data_Processing-0891B2?style=flat-square) |
+| [![Source Code](https://img.shields.io/badge/SOURCE_CODE-181B23?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TanayUmre/URLShortner) [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge)](https://urlshortener-frontend-1uyh.onrender.com) | [![Source Code](https://img.shields.io/badge/SOURCE_CODE-181B23?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TanayUmre/JobCurrent) [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge)](https://frontend-tawny-psi-86.vercel.app/) |
 
-<h3 align="center">🎯 02 — JobCurrent</h3>
-<p align="center"><strong>An AI-powered career discovery engine</strong></p>
+### More Projects & Experiments
 
-<!-- PROJECT PREVIEW: Upload assets/jobcurrent-preview.png and uncomment the image below. -->
-<!-- <p align="center"><img src="./assets/jobcurrent-preview.png" width="92%" alt="JobCurrent career discovery interface with academic eligibility matching" /></p> -->
+| Project | Description | Technologies | Links |
+| :--- | :--- | :--- | :---: |
+| 🎲 **Tenzies** | Independently developed interactive dice game. | React, JavaScript, Vite | [Source](https://github.com/TanayUmre/Tenzies-Game) · [Demo](https://tenzies-tu-7422.vercel.app/) |
+| ✨ **Lumen** | Collaborative AI financial intelligence project. | TypeScript | [Source](https://github.com/OmAmar106/Lumen-The-AI-Financial-Intelligence-Layer) |
+| 🍳 **AI-Chef** | AI-powered Indian recipe generator. | JavaScript | [Source](https://github.com/TanayUmre/AI-Chef) |
 
-<p align="center">A career discovery platform designed for <strong>Indian tech students and developers</strong>, helping surface opportunities through structured eligibility matching and automated multi-source ingestion.</p>
-
-**What it does**
-
-- 🎓 Deterministic academic eligibility matching.
-- 🏷️ CGPA, graduation batch, and branch-based matching.
-- 🔄 Automated multi-source opportunity ingestion.
-- 💼 Career opportunity discovery.
-
-<p align="center"><strong>BUILT WITH</strong></p>
+<br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/AI-7C3AED?style=flat-square" alt="AI" />
-  <img src="https://img.shields.io/badge/Data%20Processing-0891B2?style=flat-square" alt="Data Processing" />
-</p>
-
-<p align="center"><strong>Independent project</strong></p>
-<p align="center">
-  <a href="https://github.com/TanayUmre/JobCurrent"><img src="https://img.shields.io/badge/SOURCE%20CODE-181B23?style=for-the-badge&logo=github&logoColor=white" alt="View JobCurrent source code"/></a>
-  <a href="https://frontend-tawny-psi-86.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Open JobCurrent live demo"/></a>
+  <a href="https://github.com/TanayUmre?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-181B23?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
+  </a>
+  <a href="https://tanayumre.vercel.app/">
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my portfolio"/>
+  </a>
 </p>
 
 ---
-
-<h2 align="center">MORE PROJECTS &amp; EXPERIMENTS</h2>
-<p align="center"><em>Other projects and collaborative work.</em></p>
-
-<h3 align="center">✨ Lumen — The AI Financial Intelligence Layer</h3>
-<p align="center">An AI-focused financial intelligence project.</p>
-<p align="center"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></p>
-<p align="center"><strong>Contribution:</strong> Collaborative project — contributed as part of a team.</p>
-<p align="center"><a href="https://github.com/OmAmar106/Lumen-The-AI-Financial-Intelligence-Layer"><img src="https://img.shields.io/badge/VIEW%20SOURCE-181B23?style=for-the-badge&logo=github&logoColor=white" alt="View Lumen source code"/></a></p>
-<p align="center"><sub>Local project · No public demo available</sub></p>
-
-<h3 align="center">🍳 AI-Chef</h3>
-<p align="center">An AI-powered recipe generator that suggests personalized Indian recipes based on the ingredients available to the user.</p>
-<p align="center"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
-<p align="center"><strong>Independent project</strong></p>
-<p align="center"><a href="https://github.com/TanayUmre/AI-Chef"><img src="https://img.shields.io/badge/VIEW%20SOURCE-181B23?style=for-the-badge&logo=github&logoColor=white" alt="View AI-Chef source code"/></a></p>
-<p align="center"><sub>Local project · No public demo available</sub></p>
-
-<h3 align="center">🎲 Tenzies Game</h3>
-<p align="center">An interactive dice game built using React, JavaScript, and Vite.</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-<p align="center"><strong>Independent project</strong></p>
-<p align="center">
-  <a href="https://github.com/TanayUmre/Tenzies-Game"><img src="https://img.shields.io/badge/SOURCE%20CODE-181B23?style=for-the-badge&logo=github&logoColor=white" alt="View Tenzies Game source code"/></a>
-  <a href="https://tenzies-tu-7422.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Tenzies Game live demo"/></a>
-</p>
 
 ---
 
