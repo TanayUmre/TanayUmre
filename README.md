@@ -341,7 +341,6 @@ I'm interested in how software works beneath the surface — from efficient algo
   <img
     src="https://github-readme-stats.shion.dev/api/top-langs/?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
     alt="Most Used Languages"
-    width="400"
     height="200"
   />
   &nbsp;
@@ -355,7 +354,6 @@ I'm interested in how software works beneath the surface — from efficient algo
         src="https://ghfind.com/api/card/mini/tanayumre?theme=light"
         alt="GitHub Roast Score"
         width="420"
-        height="230"
       />
     </picture>
   </a>
