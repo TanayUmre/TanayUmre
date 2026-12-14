@@ -280,7 +280,7 @@ I'm interested in how software works beneath the surface — from efficient algo
   <img
     src="https://github-readme-stats.shion.dev/api/top-langs/?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
     alt="Most Used Languages"
-    height="200"
+    width="373"
   />
   &nbsp;
   <a href="https://ghfind.com/u/tanayumre?ref=badge">
