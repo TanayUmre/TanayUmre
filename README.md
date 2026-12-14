@@ -264,13 +264,13 @@ I'm interested in how software works beneath the surface — from efficient algo
   <img
     src="https://github-readme-stats.shion.dev/api?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true"
     alt="GitHub Stats"
-    height="200"
+    width="45%"
   />
   &nbsp;
   <img
     src="https://streak-stats.demolab.com/?user=TanayUmre&theme=radical&hide_border=false"
     alt="GitHub Contribution Streak"
-    height="200"
+    width="49%"
   />
 </p>
 
