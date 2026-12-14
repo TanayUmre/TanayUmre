@@ -325,13 +325,13 @@ I'm interested in how software works beneath the surface — from efficient algo
   <img
     src="https://github-readme-stats.shion.dev/api?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true"
     alt="GitHub Stats"
-    height="230"
+    height="200"
   />
   &nbsp;
   <img
     src="https://streak-stats.demolab.com/?user=TanayUmre&theme=radical&hide_border=false"
     alt="GitHub Contribution Streak"
-    height="230"
+    height="200"
   />
 </p>
 
@@ -341,8 +341,8 @@ I'm interested in how software works beneath the surface — from efficient algo
   <img
     src="https://github-readme-stats.shion.dev/api/top-langs/?username=TanayUmre&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
     alt="Most Used Languages"
-    width="430"
-    height="230"
+    width="400"
+    height="200"
   />
   &nbsp;
   <a href="https://ghfind.com/u/tanayumre?ref=badge">
@@ -354,7 +354,7 @@ I'm interested in how software works beneath the surface — from efficient algo
       <img
         src="https://ghfind.com/api/card/mini/tanayumre?theme=light"
         alt="GitHub Roast Score"
-        width="480"
+        width="420"
         height="230"
       />
     </picture>
