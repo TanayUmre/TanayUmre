@@ -298,6 +298,7 @@ I'm interested in how software works beneath the surface — from efficient algo
   </a>
 </p>
 
+<p align="center"><a href="https://leetcode.com/u/TANAY_UMRE/"><img src="https://leetgraph-nine.vercel.app/api/card?username=TANAY_UMRE" alt="TANAY_UMRE&apos;s LeetCode Activity" width="800" /></a></p>
 <!-- ROW 3: Contribution Activity Graph -->
 
 <p align="center">
